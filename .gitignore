@@ -1,0 +1,12 @@
+# Jekyll generated files
+_site/
+
+# Jekyll cache
+.jekyll-cache/
+
+# Ruby dependencies
+.bundle/
+
+# Operating system files
+.DS_Store
+Thumbs.db

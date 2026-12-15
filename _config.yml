@@ -1,0 +1,17 @@
+title: My Security Blog
+description: A secure static site hosted on Github pages.
+
+baseurl: ""
+url: "https://kucingjalanan12.github.io"
+
+permalink: /:categories/:year/:month/:day/:title/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+  - .bundle/
+  - .jekyll-cache/
+  - .git/
+  - .github/
