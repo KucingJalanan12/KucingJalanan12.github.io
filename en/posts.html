@@ -9,4 +9,10 @@ translation: /id/posts.html
 
 <h1>Come see my posts!</h1>
 <p>This is where you will find all my posts.</p>
-<a href="post1.html">POST 1</a>
+
+<ul>
+  {% assign english_posts = site.posts | where: "lang", "en" %}
+  {% for post in english_posts %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {% endfor %}
+</ul>   
